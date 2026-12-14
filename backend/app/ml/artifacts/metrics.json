@@ -1,0 +1,155 @@
+{
+  "trained_at": "2026-12-14T11:00:38.727008+00:00",
+  "dataset_rows": 20000,
+  "train_rows": 16000,
+  "test_rows": 4000,
+  "feature_count": 34,
+  "models": {
+    "lightgbm": {
+      "model_name": "lightgbm",
+      "accuracy": 0.817,
+      "precision_score": 0.8479,
+      "recall_score": 0.9314,
+      "f1_score": 0.8877,
+      "roc_auc": 0.8313,
+      "brier_score": 0.1295,
+      "train_time_ms": 3412.46,
+      "inference_latency_ms": 0.003,
+      "confusion_matrix": [
+        [
+          374,
+          519
+        ],
+        [
+          213,
+          2894
+        ]
+      ],
+      "feature_importance": [
+        {
+          "feature": "cgpa",
+          "importance": 0.09288
+        },
+        {
+          "feature": "skills_match_score",
+          "importance": 0.09
+        },
+        {
+          "feature": "institute_placement_rate",
+          "importance": 0.08333
+        },
+        {
+          "feature": "macro_job_market_index",
+          "importance": 0.07833
+        },
+        {
+          "feature": "job_portal_activity_score",
+          "importance": 0.07773
+        },
+        {
+          "feature": "industry_demand_index",
+          "importance": 0.07636
+        },
+        {
+          "feature": "visa_friendliness_score",
+          "importance": 0.06667
+        },
+        {
+          "feature": "loan_amount_usd",
+          "importance": 0.0647
+        },
+        {
+          "feature": "applications_submitted",
+          "importance": 0.05485
+        },
+        {
+          "feature": "internship_performance_score",
+          "importance": 0.05242
+        },
+        {
+          "feature": "interviews_scheduled",
+          "importance": 0.05121
+        },
+        {
+          "feature": "prior_work_exp_months",
+          "importance": 0.04864
+        }
+      ],
+      "salary_rmse": 4534.84,
+      "salary_r2": 0.9743
+    },
+    "xgboost": {
+      "model_name": "xgboost",
+      "accuracy": 0.8153,
+      "precision_score": 0.8454,
+      "recall_score": 0.9327,
+      "f1_score": 0.8869,
+      "roc_auc": 0.8337,
+      "brier_score": 0.1284,
+      "train_time_ms": 779.96,
+      "inference_latency_ms": 0.0008,
+      "confusion_matrix": [
+        [
+          363,
+          530
+        ],
+        [
+          209,
+          2898
+        ]
+      ],
+      "feature_importance": [
+        {
+          "feature": "skills_match_score",
+          "importance": 0.22509
+        },
+        {
+          "feature": "internship_performance_score",
+          "importance": 0.06457
+        },
+        {
+          "feature": "backlogs",
+          "importance": 0.0632
+        },
+        {
+          "feature": "interviews_scheduled",
+          "importance": 0.05049
+        },
+        {
+          "feature": "internships_count",
+          "importance": 0.04488
+        },
+        {
+          "feature": "institute_tier",
+          "importance": 0.03898
+        },
+        {
+          "feature": "cgpa",
+          "importance": 0.03754
+        },
+        {
+          "feature": "institute_placement_rate",
+          "importance": 0.02511
+        },
+        {
+          "feature": "stem_designated",
+          "importance": 0.02183
+        },
+        {
+          "feature": "industry_demand_index",
+          "importance": 0.02173
+        },
+        {
+          "feature": "job_portal_activity_score",
+          "importance": 0.02098
+        },
+        {
+          "feature": "applications_submitted",
+          "importance": 0.02094
+        }
+      ],
+      "salary_rmse": 4640.48,
+      "salary_r2": 0.9731
+    }
+  }
+}
